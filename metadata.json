@@ -1,0 +1,6 @@
+{
+  "name": "Tim — 3D Minecraft Character Studio",
+  "description": "Interactive pure Three.js 3D showcase featuring Tim, a procedurally rigged and textured Minecraft-style character with expressive animations, themes, and accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
